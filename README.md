@@ -79,9 +79,9 @@ road layout, lane markings, perspective and building edges from what remains. Th
 
 ```mermaid
 flowchart LR
-    A["🖼️ ImageNet MAE ViT-B<br/>Meta, self-supervised"] --> B["Continued MAE training<br/>on KITTI raw images"]
-    B --> C["🧠 KITTI-adapted encoder<br/>best validation PSNR"]
-    C --> D["🚗 Part II:<br/>TSformer-VO initialisation"]
+    A[" ImageNet MAE ViT-B<br/>Meta, self-supervised"] --> B["Continued MAE training<br/>on KITTI raw images"]
+    B --> C[" KITTI-adapted encoder<br/>best validation PSNR"]
+    C --> D[" Part II:<br/>TSformer-VO initialisation"]
 
     style A fill:#dbeafe,stroke:#2563eb,color:#111827
     style B fill:#dcfce7,stroke:#16a34a,color:#111827
