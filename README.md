@@ -498,8 +498,6 @@ of the **VIBOT MSc Programme, Université de Bourgogne**.
 
 **Team:** Komal Dawood · Sadia Saeed · Xining Li · Terryl Ngueti Ngouadjio
 
-We thank **Mr. Zaar Khizar** (Université Clermont Auvergne) for project supervision and
-**Prof. David Fofi** (VIBOT Programme Director, Université de Bourgogne) for academic guidance.
 The model builds on Meta's public MAE code and weights.
 
 ---
