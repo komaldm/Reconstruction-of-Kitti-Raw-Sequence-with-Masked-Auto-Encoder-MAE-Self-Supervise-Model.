@@ -393,10 +393,15 @@ Hidden-patch PSNR on the KITTI validation images (fixed masks):
 Frame-by-frame reconstruction on KITTI odometry sequence 03, which the MAE never saw during
 training: original frame, masked input (75% hidden) and reconstruction.
 
-<!-- Drag the .mp4 onto the line below while editing on GitHub; it will insert a playable link. -->
+<div align="center">
 
-VIDEO_LINK_HERE
+<a href="mae-seq03.mp4">
+  <img src="figures/kitti_mae/04_reconstruction_single.png" width="80%" alt="Watch the MAE reconstruction video">
+</a>
 
+**▶️ [Watch the reconstruction video](mae-seq03.mp4)**
+
+</div>
 ---
 
 ## 🧪 Development Workflow
