@@ -505,6 +505,8 @@ of the **VIBOT MSc Programme, Université de Bourgogne**.
 **Team:** Komal Dawood · Sadia Saeed · Xinning Li · Terryl Ngueti Ngouadjio
 
 We thank Professor Joaquin Rodriguez ** (Université Bourgogne Europe) for project supervision and and academic guidance. 
+
+
 The model builds on the public TSformer-VO code and Meta's MAE.
 
 ---
