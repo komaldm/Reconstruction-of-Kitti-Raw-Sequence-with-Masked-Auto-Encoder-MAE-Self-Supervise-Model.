@@ -446,9 +446,9 @@ comparison isolates the effect of the pretrained initialisation.
 
 ```mermaid
 flowchart LR
-    A["🧠 KITTI-adapted<br/>MAE encoder"] --> C["TSformer-VO<br/>MAE initialisation"]
-    B["🎲 Random<br/>weights"] --> D["TSformer-VO<br/>from scratch"]
-    C --> E["📊 Same recipe, same data,<br/>same evaluation on KITTI"]
+    A[" KITTI-adapted<br/>MAE encoder"] --> C["TSformer-VO<br/>MAE initialisation"]
+    B[" Random<br/>weights"] --> D["TSformer-VO<br/>from scratch"]
+    C --> E[" Same recipe, same data,<br/>same evaluation on KITTI"]
     D --> E
 
     style A fill:#fef9c3,stroke:#ca8a04,color:#111827
