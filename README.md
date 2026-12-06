@@ -395,13 +395,13 @@ training: original frame, masked input (75% hidden) and reconstruction.
 
 <div align="center">
 
-<a href="mae-seq03.mp4">
-  <img src="figures/kitti_mae/04_reconstruction_single.png" width="80%" alt="Watch the MAE reconstruction video">
-</a>
+<img src="figures/kitti_mae/mae_seq03.gif" width="95%" alt="MAE reconstruction on KITTI sequence 03">
 
-**▶️ [Watch the reconstruction video](mae-seq03.mp4)**
+**▶️ [Full-length video (MP4)](mae-seq03.mp4)**
 
 </div>
+
+---
 ---
 
 ## 🧪 Development Workflow
