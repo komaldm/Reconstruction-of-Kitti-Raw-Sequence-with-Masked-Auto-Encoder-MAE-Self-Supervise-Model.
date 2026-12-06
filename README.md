@@ -92,14 +92,18 @@ flowchart LR
 ### Masked Autoencoder
 
 ```mermaid
-flowchart TD
-    A["📷 KITTI frame<br/>192 × 640"] --> B["Patchify<br/>12 × 40 = 480 patches"]
-    B --> C["Random masking<br/>75% hidden"]
-    C --> D["ViT-B encoder<br/>120 visible patches<br/>12 blocks, width 768"]
-    D --> E["Add mask tokens<br/>and sine-cosine positions"]
-    E --> F["Decoder<br/>8 blocks, width 512"]
-    F --> G["Reconstructed image"]
-    G --> H["MSE on hidden patches"]
+flowchart TB
+    subgraph Enc["Input & encoder"]
+        direction LR
+        A["📷 KITTI frame<br/>192 × 640"] --> B["Patchify<br/>12 × 40 = 480 patches"] --> C["Random masking<br/>75% hidden"] --> D["ViT-B encoder<br/>120 visible patches<br/>12 blocks, width 768"]
+    end
+
+    subgraph Dec["Decoder & loss"]
+        direction LR
+        E["Add mask tokens<br/>and sine-cosine positions"] --> F["Decoder<br/>8 blocks, width 512"] --> G["Reconstructed image"] --> H["MSE on hidden patches"]
+    end
+
+    Enc --> Dec
 
     style A fill:#dbeafe,stroke:#2563eb,color:#111827
     style B fill:#dbeafe,stroke:#2563eb,color:#111827
@@ -110,7 +114,6 @@ flowchart TD
     style G fill:#e0e7ff,stroke:#4f46e5,color:#111827
     style H fill:#e0e7ff,stroke:#4f46e5,color:#111827
 ```
-
 ### Training Objective
 
 The loss is the mean squared error over the set of hidden patches **M**:
