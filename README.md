@@ -97,8 +97,7 @@ flowchart TD
     B --> C["Random masking<br/>75% hidden"]
     C --> D["ViT-B encoder<br/>120 visible patches<br/>12 blocks, width 768"]
     D --> E["+ mask tokens<br/>+ sine–cosine positions"]
-    E --> F["Decoder<br/>8 blocks, width 512"]
-    F --> G["Reconstructed image"]
+    E --> F["Decoder<br/>8 blocks, width 512"]    F --> G["Reconstructed image"]
     G --> H["MSE on hidden patches"]
 
     style A fill:#dbeafe,stroke:#2563eb,color:#111827
