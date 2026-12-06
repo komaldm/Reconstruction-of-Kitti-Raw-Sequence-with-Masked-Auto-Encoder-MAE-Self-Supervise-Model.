@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🚗 Masked Autoencoder on KITTI Raw
+#  Masked Autoencoder on KITTI Raw
 ## Part I — Domain-Adaptive MAE Pretraining for Driving Scenes
 
 ### Self-Supervised Learning • ViT-B Masked Autoencoder • Scene Reconstruction from 25% of the Image
