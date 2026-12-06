@@ -504,7 +504,8 @@ of the **VIBOT MSc Programme, Université de Bourgogne**.
 
 **Team:** Komal Dawood · Sadia Saeed · Xining Li · Terryl Ngueti Ngouadjio
 
-The model builds on Meta's public MAE code and weights.
+We thank Professor Joaquin Rodriguez ** (Université Bourgogne Europe) for project supervision and and academic guidance. 
+The model builds on the public TSformer-VO code and Meta's MAE.
 
 ---
 
