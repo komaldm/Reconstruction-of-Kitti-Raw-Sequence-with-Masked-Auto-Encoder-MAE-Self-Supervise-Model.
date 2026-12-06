@@ -95,7 +95,7 @@ flowchart LR
 flowchart LR
     subgraph Enc["Input & encoder"]
         direction LR
-        A["📷 KITTI frame<br/>192 × 640"] --> B["Patchify<br/>12 × 40 = 480 patches"] --> C["Random masking<br/>75% hidden"] --> D["ViT-B encoder<br/>120 visible patches<br/>12 blocks, width 768"]
+        A["KITTI frame<br/>192 × 640"] --> B["Patchify<br/>12 × 40 = 480 patches"] --> C["Random masking<br/>75% hidden"] --> D["ViT-B encoder<br/>120 visible patches<br/>12 blocks, width 768"]
     end
 
     subgraph Dec["Decoder & loss"]
