@@ -129,10 +129,10 @@ where *x<sub>i</sub>* is a hidden patch (ImageNet-normalised pixels) and *x̂<su
 
 | Reason | Explanation |
 |:---|:---|
-| 🏷️ No labels | Needs only single images, so it trains on unlabelled driving data |
-| ⚡ Affordable | The encoder processes only 25% of the patches, so ViT-B fits one 16 GB GPU |
-| 📐 Keeps geometry | Reconstructing pixels in place rewards features that keep the scene layout |
-| 🔗 Direct transfer | A plain ViT with the same blocks as the spatial part of TSformer-VO |
+|  No labels | Needs only single images, so it trains on unlabelled driving data |
+|  Affordable | The encoder processes only 25% of the patches, so ViT-B fits one 16 GB GPU |
+|  Keeps geometry | Reconstructing pixels in place rewards features that keep the scene layout |
+|  Direct transfer | A plain ViT with the same blocks as the spatial part of TSformer-VO |
 
 ---
 
