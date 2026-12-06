@@ -63,13 +63,13 @@ road layout, lane markings, perspective and building edges from what remains. Th
 
 | Feature | Description |
 |:---|:---|
-| 🧩 Masked Image Modelling | 75% of the 16 × 16 patches hidden; the model reconstructs them |
-| 🌍 Domain Adaptation | ImageNet MAE weights further trained on KITTI driving scenes |
-| 🖼️ Native KITTI Shape | 192 × 640 input, 12 × 40 patch grid, fixed 2-D sine–cosine positions |
-| 🔒 Leakage-Free Validation | Blocked split with a 32-frame gap; no KITTI odometry sequence used |
-| ⚡ Efficient ViT-B Training | Encoder sees only 25% of the patches, so it fits one 16 GB GPU |
-| 🔍 Rich Diagnostics | Error maps, edge comparison, attention maps, error statistics |
-| 🎬 Video Output | Frame-by-frame reconstruction video on an unseen sequence |
+|  Masked Image Modelling | 75% of the 16 × 16 patches hidden; the model reconstructs them |
+|  Domain Adaptation | ImageNet MAE weights further trained on KITTI driving scenes |
+|  Native KITTI Shape | 192 × 640 input, 12 × 40 patch grid, fixed 2-D sine–cosine positions |
+|  Leakage-Free Validation | Blocked split with a 32-frame gap; no KITTI odometry sequence used |
+|  Efficient ViT-B Training | Encoder sees only 25% of the patches, so it fits one 16 GB GPU |
+|  Rich Diagnostics | Error maps, edge comparison, attention maps, error statistics |
+|  Video Output | Frame-by-frame reconstruction video on an unseen sequence |
 
 ---
 
