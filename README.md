@@ -20,7 +20,7 @@ KITTI driving images, that learns to reconstruct a full road scene from a quarte
 [Results](#-results-and-evaluation) •
 [Usage](#-usage) •
 [Video](#-demonstration-video) •
-[Part II](#-part-ii--mae-for-transformer-based-visual-odometry)
+ [Part II Repository ➜](https://github.com/komaldm/Does-MAE-Pretraining-Help-Transformer-Visual-Odometry)
 
 <br>
 
@@ -456,7 +456,8 @@ On six KITTI test sequences, MAE initialisation lowered the translational drift 
 rotational drift by **21.2%** and the per-frame translation error by **10.4%**, while the per-frame
 rotation error rose and the absolute trajectory error stayed about equal.
 
-The Part II code and full analysis are in a separate repository *(link coming soon)*.
+The Part II code and full analysis are in
+**[Does-MAE-Pretraining-Help-Transformer-Visual-Odometry](https://github.com/komaldm/Does-MAE-Pretraining-Help-Transformer-Visual-Odometry)**.
 
 ---
 
