@@ -40,7 +40,7 @@ vehicle. This repository presents **Part I** of a two-part study: it uses those 
 to adapt a **Masked Autoencoder (MAE)** to driving scenes.
 
 A ViT-B MAE is initialised from Meta's public **ImageNet MAE** checkpoint and its training is
-continued on **unlabelled KITTI raw images**. With 75% of every image hidden, the model has to infer
+continued on **unlabelled KITTI raw images**. With 75% of every image hidden and 25% of the visible image patches, the model has to infer
 road layout, lane markings, perspective and building edges from what remains. The result is a
 **KITTI-adapted ViT-B encoder**, which is the starting point for Part II.
 
